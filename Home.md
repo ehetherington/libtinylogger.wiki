@@ -1,5 +1,10 @@
 **Welcome to the libtinylogger wiki!**
 
+**UNDER CONSTRUCTION**
+Slicing and dicing the guide at https://github.com/ehetherington/libtinylogger/guide/guide.md
+
+Please see the repo [README](https://github.com/ehetherington/libtinylogger/)
+
 *Table of contents*
 
 [[levels|levels]]
