@@ -10,7 +10,7 @@ Or, [here](./logger.dtd)
 The millis element is the number of milliseconds since the epoch.
 The nanos element is number of nanoseconds to add to that.
 
-So, to create them from a timespec:
+So, to create the values for the millis and nanos elements from a timespec:
 
 ```
     struct timespec *ts;
@@ -20,8 +20,6 @@ So, to create them from a timespec:
     time_millis = ts->tv_sec * 1000 + ts->tv_nsec / 1000000;
     time_nanos = ts->tv_nsec % 1000000;
 ```
-
-To create the values for the millis and nanos element
 
 ### Tinylogger to XMLFormatter xml element mapping
 
