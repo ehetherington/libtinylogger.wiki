@@ -1,1 +1,6 @@
-Welcome to the libtinylogger wiki!
+**Welcome to the libtinylogger wiki!**
+
+*Table of contents*
+
+
+[[Performance|performance]]
