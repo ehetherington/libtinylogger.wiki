@@ -21,7 +21,7 @@ A test of the number of messages per second written to a file.
 An XML output formmatter has been provided that is compatible with the
 java.util.logging.XMLFormatter format.
 
-[daemon hints](./daemon-hints.md)
+[daemon hints|daemon-hints]
 Some hints to set up use in a daemon.
 
 [installing as a lib](./install-as-lib.md)
