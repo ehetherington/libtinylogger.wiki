@@ -2,27 +2,22 @@
 
 *Table of contents*
 
-
-[[Performance|performance]]
-
-
-
-[levels](./levels.md)
+[[levels|levels]]
 The levels available include all the systemd levels, augmented with some
 java.util.logging flavored ones.
 
-[doxygen installation tips](./doxygen.md)
+[[doxygen installation tips|doxygen]]
 Doxygen was used to document the code.
 
-[performance](./performance.md)
+[[performance|performance]]
 A test of the number of messages per second written to a file.
 
-[xml_formatter](./xml_formatter.md)
+[[xml formatter|xml-formatter]]
 An XML output formmatter has been provided that is compatible with the
 java.util.logging.XMLFormatter format.
 
-[daemon hints](./daemon-hints.md)
+[[daemon hints|daemon-hints]]
 Some hints to set up use in a daemon.
 
-[installing as a lib](./install-as-lib.md)
+[[installing as a lib|install-as-lib]]
 Notes about installing as a lib.
