@@ -6,7 +6,7 @@ Slicing and dicing the [guide](https://github.com/ehetherington/libtinylogger/bl
 
 Also see the repo [README](https://github.com/ehetherington/libtinylogger/)
 
-*Table of contents*
+*Topics*
 
 [[levels|levels]]
 The levels available include all the systemd levels, augmented with some
