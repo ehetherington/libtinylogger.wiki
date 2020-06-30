@@ -12,8 +12,8 @@ The nanos element is number of nanoseconds to add to that.
 
 So, to create them from a timespec:
 
-```{.c}
-	struct timespec *ts;
+```
+    struct timespec *ts;
     long int time_millis;
     long int time_nanos;
 
