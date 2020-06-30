@@ -7,14 +7,14 @@
 
 
 
-[levels](./levels.md)
+[[levels|levels]]
 The levels available include all the systemd levels, augmented with some
 java.util.logging flavored ones.
 
-[doxygen installation tips](./doxygen.md)
+[[doxygen installation tips|doxygen.md]]
 Doxygen was used to document the code.
 
-[performance](./performance.md)
+[[performance|performance.md]]
 A test of the number of messages per second written to a file.
 
 [xml_formatter](./xml_formatter.md)
