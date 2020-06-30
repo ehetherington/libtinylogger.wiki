@@ -6,13 +6,13 @@
 The levels available include all the systemd levels, augmented with some
 java.util.logging flavored ones.
 
-[[doxygen installation tips|doxygen.md]]
+[[doxygen installation tips|doxygen]]
 Doxygen was used to document the code.
 
 [[performance|performance]]
 A test of the number of messages per second written to a file.
 
-[[xml_formatter|xml-formatter]]
+[[xml formatter|xml-formatter]]
 An XML output formmatter has been provided that is compatible with the
 java.util.logging.XMLFormatter format.
 
