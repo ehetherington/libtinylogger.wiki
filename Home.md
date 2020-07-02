@@ -27,3 +27,9 @@ Some hints to set up use in a daemon.
 
 [[installing as a lib|install-as-lib]]
 Notes about installing as a lib.
+
+[installing as a lib](install-as-lib)
+Notes about installing as a lib.
+
+[installing as a lib](install-as-lib.md)
+Notes about installing as a lib.
